@@ -23,7 +23,7 @@
         "_text": "zh-tw"
       },
       "lastBuildDate": {
-        "_text": "Sat, 28 Nov 2026 11:42:36 +0800"
+        "_text": "Sat, 28 Nov 2026 23:58:03 +0800"
       },
       "image": {
         "title": {
@@ -43,6 +43,34 @@
         }
       },
       "item": [
+        {
+          "title": {
+            "_cdata": "【電玩瘋】手機週報《魔物獵人 崛起 NETFLIX》、《hololive 麻將》與《Inugrams》等遊戲"
+          },
+          "description": {
+            "_cdata": "\n\n　　巴哈姆特電玩瘋本週介紹共 11 款手機遊戲，包含由 Capcom 製作、Netflix 推出的多人動作遊戲《魔物獵人 崛起 NETFLIX（MONSTER HUNTER RISE NETFLIX）》、射擊遊戲新作《神射砲艦（Gunboat God）》、電視動畫《【我推的孩子】》官方益智遊戲《【我推的孩子】益智之...."
+          },
+          "link": {
+            "_cdata": "https://gnn.gamer.com.tw/detail.php?sn=315778"
+          },
+          "pubDate": {
+            "_text": "Sat, 28 Nov 2026 20:00:01 +0800"
+          }
+        },
+        {
+          "title": {
+            "_cdata": "歌手 LiSA 與聲優鈴木達央宣布離婚  結束近 7 年夫妻關係"
+          },
+          "description": {
+            "_cdata": "\n\n　　曾為《鬼滅之刃》、《刀劍神域》等多部動畫演唱主題曲的日本歌手 LiSA，與曾為《Free!》、《七大罪》等作品配音的聲優鈴木達央，於今（28）日分別透過各自的官方網站宣布離婚消息。兩人於 2020 年 1 月 22 日宣布結婚，並於 2023 年 4 月公開迎來第一個孩子的消息。\n\n&nbsp;\n\n\n\n\n\nLi...."
+          },
+          "link": {
+            "_cdata": "https://gnn.gamer.com.tw/detail.php?sn=315777"
+          },
+          "pubDate": {
+            "_text": "Sat, 28 Nov 2026 17:53:30 +0800"
+          }
+        },
         {
           "title": {
             "_cdata": "邊聽 Lo-Fi 電台邊闖蕩雨中廢墟！Team Cherry 發行《雨聲電台 Radio Rain》首度亮相"
@@ -433,34 +461,6 @@
           },
           "pubDate": {
             "_text": "Fri, 27 Nov 2026 18:04:08 +0800"
-          }
-        },
-        {
-          "title": {
-            "_cdata": "《瑪奇英雄傳：反抗命運》揭曉新角色「諾克緹亞」戰鬥機制　揮舞暗影戰鐮與守護靈並肩作戰"
-          },
-          "description": {
-            "_cdata": "\n\n　　由 NEXON 開發、以《瑪奇英雄傳》世界觀為基礎的動作角色扮演遊戲《瑪奇英雄傳：反抗命運（暫譯，Vindictus: Defying Fate）》今日公開新角色「諾克緹亞（Noctia）」的戰鬥機制，帶領玩家瞭解這個新角色的風貌。\n\n&nbsp;\n\n\n\n\n\n新角色諾克緹亞\n\n\n\n\n&nbsp;\n\n　　NEXO...."
-          },
-          "link": {
-            "_cdata": "https://gnn.gamer.com.tw/detail.php?sn=315741"
-          },
-          "pubDate": {
-            "_text": "Fri, 27 Nov 2026 18:01:16 +0800"
-          }
-        },
-        {
-          "title": {
-            "_cdata": "《菇菇》系列完全新作《冒險客棧 菇菇亭》開放預先註冊 預定 12 月正式上市"
-          },
-          "description": {
-            "_cdata": "\n\n\n　　智慧型手機遊戲《菇菇栽培研究室》系列的開發商 Beeworks Co., Ltd 宣布，全新手機遊戲《冒險客棧 菇菇亭》現已於 App Store 及 Google Play 開放預先註冊。遊戲預定於 2026 年 12 月推出。\n\n&nbsp;\n\n&nbsp;\n\n&nbsp;\n\n&nbsp;\n\n&nbsp;...."
-          },
-          "link": {
-            "_cdata": "https://gnn.gamer.com.tw/detail.php?sn=315740"
-          },
-          "pubDate": {
-            "_text": "Fri, 27 Nov 2026 17:56:20 +0800"
           }
         }
       ]
